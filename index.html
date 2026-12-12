@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>PHO PANIC! 🍜</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="hud">
+    <div id="title">PHO PANIC! 🍜</div>
+    <div class="meters">
+      <div class="meter">
+        <span class="label">Honger 🍜</span>
+        <div class="bar"><div id="hungerFill" class="fill hunger"></div></div>
+      </div>
+      <div class="meter">
+        <span class="label">Dorst 🍵</span>
+        <div class="bar"><div id="thirstFill" class="fill thirst"></div></div>
+      </div>
+    </div>
+    <div id="stats">
+      <span id="foodStat">🍗 Jouw eten: 5</span>
+      <span id="scoreStat">Score: 0</span>
+      <span id="timeStat">Tijd: 0s</span>
+    </div>
+  </div>
+
+  <div id="bubble" class="hidden"></div>
+  <div id="flash"></div>
+
+  <div id="controls">
+    <button id="phoBtn">🍜 Serveer Pho <kbd>P</kbd></button>
+    <button id="drinkBtn">🍵 Serveer Drinken <kbd>D</kbd></button>
+  </div>
+
+  <div id="gameover" class="hidden">
+    <div class="panel">
+      <h1>😤 GAME OVER!</h1>
+      <p>Anh Phở heeft al jouw eten opgegeten!</p>
+      <p id="finalStats"></p>
+      <button id="restartBtn">🔁 Opnieuw spelen</button>
+    </div>
+  </div>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>
